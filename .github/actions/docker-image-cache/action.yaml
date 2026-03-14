@@ -26,7 +26,7 @@ runs:
         install: true
 
     - name: "Build image with cache and load to daemon"
-      uses: "docker/build-push-action@v6"
+      uses: "docker/build-push-action@v7"
       with:
         context: "${{ inputs.context }}"
         file: "${{ inputs.file }}"
