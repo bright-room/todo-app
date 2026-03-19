@@ -25,7 +25,7 @@ spring-dependency-management = { id = "io.spring.dependency-management", version
 #############################################
 # linter
 #############################################
-spotless = { id = "com.diffplug.spotless", version = { strictly = "8.2.1" } }
+spotless = { id = "com.diffplug.spotless", version = { strictly = "8.4.0" } }
 
 [libraries]
 #############################################
